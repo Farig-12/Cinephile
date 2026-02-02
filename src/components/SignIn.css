@@ -1,0 +1,144 @@
+.signin-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(45deg, #1a1a2e 0%, #16213e 50%, #1a1a2e 100%);
+  padding: 20px;
+}
+
+.signin-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.welcome-text {
+  color: #ffffff;
+  font-family: "FatFace", serif;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.logo-text {
+  text-align: center;
+  margin-bottom: 40px;
+  font-family: "FatFace", serif;
+  font-size: 42px;
+}
+
+.cine {
+  color: #ff4d94;
+}
+
+.phile {
+  color: #00c2cb;
+}
+
+.auth-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.tab {
+  color: #b4ac9c;
+  text-decoration: none;
+  font-family: "light", sans-serif;
+  font-size: 18px;
+  padding: 5px 15px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.tab.active {
+  color: #ffffff;
+}
+
+.tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, #ff4d94, #00c2cb);
+}
+
+.signin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  position: relative;
+}
+
+.form-input {
+  width: 100%;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: #ffffff;
+  font-family: "light", sans-serif;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.form-input::placeholder {
+  color: #b4ac9c;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.login-btn {
+  background: linear-gradient(90deg, #ff4d94, #00c2cb);
+  color: #ffffff;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-family: "lightBold", sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  margin-top: 20px;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+} 
+
+.back-home {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: linear-gradient(90deg, #ff4d94, #00c2cb);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+.back-home:hover {
+  transform: translateY(-2px);
+} 

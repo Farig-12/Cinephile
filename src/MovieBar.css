@@ -1,0 +1,86 @@
+.movie-bar-container {
+    position: absolute;
+    top: 140%; 
+    width: 100%;
+    overflow: hidden;
+    box-shadow: 
+      0 0 15px rgba(234, 234, 217, 0.8), 
+      inset 0 0 10px rgba(234, 234, 217, 0.7),
+      0 0 25px rgba(234, 234, 217, 0.9);
+  }
+  
+  .movie-bar {
+    display: flex;
+    gap: 3%;
+    background-color: rgb(199, 199, 185); 
+    padding: 20px;
+    overflow-x: scroll;
+    -ms-overflow-style: none;  
+    scrollbar-width: none;
+  }
+  
+  
+.movie-bar-container::-webkit-scrollbar {
+    display: none; 
+  }
+
+  
+  /* Scroll buttons */
+  .scroll-btn {
+    position: absolute;
+    top: 163%;
+    transform: translateY(-50%);
+    background:transparent;
+    border: 1px solid #b4ac9c;
+    color: #b4ac9c;
+    font-size: 24px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: 0.3s;
+    z-index: 10;
+  }
+  
+  .scroll-btn.left {
+    left: 10px;
+  }
+  
+  .scroll-btn.right {
+    right: 10px;
+  }
+  
+  .scroll-btn:hover {
+    background-color: rgba(47, 46, 46, 0.7);
+  }
+  
+  /* Fade Effect on Edges (Inside the container now) */
+  .fade-left, .fade-right {
+    position: absolute;
+    top: 0;
+    width: 80px;
+    height: 100%;
+    z-index: 5;
+    pointer-events: none; 
+    transition: opacity 0.3s ease-in-out;
+}
+
+.fade-left.hidden, .fade-right.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.fade-left.visible, .fade-right.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.fade-left {
+    left: 0;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.2), transparent);
+}
+
+.fade-right {
+    right: 0;
+    background: linear-gradient(to left, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.2), transparent);
+}
+

@@ -1,0 +1,20 @@
+@font-face {
+    font-family: 'title1';
+    src: url('/Fonts/Bodoni Bd BT Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.t{
+    font-family:'title1';
+    color: #c1b9aa;
+    position: absolute;
+    top: 30%;
+    left: 60%;
+    font-size: 35px;
+}
+
+
+
+
+  
